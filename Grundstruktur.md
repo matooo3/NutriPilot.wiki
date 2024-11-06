@@ -1,4 +1,0 @@
-- Generate button (Prio 1)
-- Einkaufsliste
-- Wochenplan
-- Rezepte im Wochenplan aufrufen
