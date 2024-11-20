@@ -2,3 +2,4 @@
 - Kalorieneingabe
 - Ernährungsart (Vegetarier usw.)
 - Effiziente Verwendung der Lebensmittel (Lebensmittel Wiederverwenden)
+- Anzahl der Tage kann man bestimmen
