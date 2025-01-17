@@ -1,0 +1,2 @@
+- Show icons for food categories (behind every ingredient)
+- Supermarket category (How did they categorize their food?)
